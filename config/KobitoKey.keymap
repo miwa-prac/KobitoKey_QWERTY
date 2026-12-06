@@ -100,9 +100,9 @@
         default_layer_win {
             label = "WIN";
             bindings = <
-&kp Q         &kp W  &kp E          &kp R        &kp T                 &kp Y                   &kp U        &kp I      &kp O    &kp P
-&kp A         &mt LEFT_CONTROL S  &kp D          &kp F        &kp G                 &kp H                   &kp J        &kp K      &lt 5 L  &kp MINUS
-&kp Z         &kp X  &kp C          &kp V        &kp B                 &kp N                   &kp M        &kp COMMA  &kp DOT  &kp UNDERSCORE
+&kp Q         &kp W    &kp E          &kp R        &kp T                 &kp Y                   &kp U        &kp I      &kp O    &kp P
+&kp A         &kp S    &kp D          &kp F        &kp G                 &kp H                   &kp J        &kp K      &lt 5 L  &kp MINUS
+&kp Z         &kp X    &kp C          &kp V        &kp B                 &kp N                   &kp M        &kp COMMA  &kp DOT  &kp UNDERSCORE
 &kp LEFT_WIN  &kp ESC  &kp BACKSPACE  &lt 2 SPACE  &mt LEFT_SHIFT ENTER  &mt LEFT_CONTROL ENTER  &lt 3 SPACE  &kp TAB    &none    &mt LEFT_ALT 0
             >;
         };
@@ -130,20 +130,20 @@
         ARROW {
             label = "ARROW";
             bindings = <
-&trans          &trans  &trans  &trans                 &trans                &trans                               &kp LC(LS(TAB))     &kp UP_ARROW    &kp LC(TAB)          &trans
-&trans          &trans  &trans  &trans                 &trans                &kp LG(LEFT_ARROW)                   &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT            &kp LG(RIGHT_ARROW)
-&kp LS(LG(S))   &trans  &trans  &trans                 &trans                &trans                               &kp LA(LEFT_ARROW)  &trans          &kp LA(RIGHT_ARROW)  &kp LG(W)
-&kp LS(DELETE)  &trans  &trans  &kp LS(LC(LESS_THAN))  &kp LS(LC(KP_SLASH))  &mt LEFT_SHIFT LS(LC(GREATER_THAN))  &trans              &trans          &trans               &kp LS(LG(T))
+&trans          &trans  &trans  &trans                 &trans                &trans                                 &kp LC(LS(TAB))     &kp UP_ARROW    &kp LC(TAB)          &trans
+&trans          &trans  &trans  &trans                 &trans                &kp LG(LEFT_ARROW)                     &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT            &kp LG(RIGHT_ARROW)
+&kp LS(LG(S))   &trans  &trans  &trans                 &trans                &trans                                 &kp LA(LEFT_ARROW)  &trans          &kp LA(RIGHT_ARROW)  &kp LG(W)
+&kp LS(DELETE)  &trans  &trans  &kp LS(LC(LESS_THAN))  &kp LS(LC(KP_SLASH))  &mt (LEFT_SHIFT) LS(LC(GREATER_THAN))  &trans              &trans          &trans               &kp LS(LG(T))
             >;
         };
 
         MOUSE {
             label = "AUTO_MOUSE";
             bindings = <
-&trans     &trans  &trans  &trans    &trans  &trans  &trans  &mkp MB1  &mkp MB2  &trans
-&trans     &trans  &trans  &trans    &trans  &trans  &trans  &trans    &trans    &mkp MB3
-&trans     &trans  &trans  &trans    &trans  &trans  &trans  &trans    &trans    &trans
-&kp LSHFT  &trans  &trans  &lt 2 SPACE  &to 0   &trans  &trans  &trans    &to 0     &mt RIGHT_ALT 0
+&trans     &trans              &trans  &trans       &trans  &trans  &trans  &mkp MB1  &mkp MB2  &trans
+&trans     &mt LEFT_CONTROL S  &trans  &trans       &trans  &trans  &trans  &trans    &trans    &mkp MB3
+&trans     &trans              &trans  &trans       &trans  &trans  &trans  &trans    &trans    &trans
+&kp LSHFT  &trans              &trans  &lt 2 SPACE  &to 0   &trans  &trans  &trans    &to 0     &mt RIGHT_ALT 0
             >;
         };
 
@@ -180,20 +180,20 @@
         default_layer_ipad {
             label = "IPAD";
             bindings = <
-&kp Q         &kp W           &kp E           &kp R          &kp T         &kp Y                 &kp U         &kp I        &kp O     &kp P
+&kp Q         &kp W               &kp E           &kp R          &kp T         &kp Y                 &kp U         &kp I        &kp O     &kp P
 &kp A         &mt LEFT_CONTROL S  &kp D           &kp F          &kp G         &kp H                 &kp J         &kp K        &lt 11 L  &kp COMMA
-&kp Z         &kp X           &kp C           &kp V          &kp B         &kp N                 &kp M         &mkp MB1     &mkp MB2  &mkp MB3
-&kp LEFT_GUI  &kp LANGUAGE_1  &kp LANGUAGE_2  &kp BACKSPACE  &lt 10 SPACE  &mt LEFT_SHIFT ENTER  &kp LEFT_GUI  &lt 9 SPACE  &kp DOT   &mt LEFT_ALT 0
+&kp Z         &kp X               &kp C           &kp V          &kp B         &kp N                 &kp M         &mkp MB1     &mkp MB2  &mkp MB3
+&kp LEFT_GUI  &kp LANGUAGE_1      &kp LANGUAGE_2  &kp BACKSPACE  &lt 10 SPACE  &mt LEFT_SHIFT ENTER  &kp LEFT_GUI  &lt 9 SPACE  &kp DOT   &mt LEFT_ALT 0
             >;
         };
 
         mouse_layer_ipad {
             label = "IPAD_ARROW";
             bindings = <
-&trans          &trans                &trans     &trans                 &trans                &trans                               &kp LS(LG(TAB))     &kp UP_ARROW    &kp LG(TAB)          &trans
-&kp LG(A)       &kp LG(S)             &kp LG(D)  &kp LG(F)              &kp LG(G)             &trans                               &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT            &trans
-&kp LG(Z)       &kp LG(X)             &kp LG(C)  &kp LG(V)              &kp LG(B)             &trans                               &kp LG(LEFT_ARROW)  &trans          &kp LG(RIGHT_ARROW)  &kp LG(W)
-&kp LS(DELETE)  &kp LS(LG(NUMBER_4))  &trans     &kp LS(LC(LESS_THAN))  &kp LS(LC(KP_SLASH))  &mt LEFT_SHIFT LS(LC(GREATER_THAN))  &trans              &trans          &trans               &kp LG(LS(T))
+&trans          &trans                &trans     &trans                 &trans                &trans                                 &kp LS(LG(TAB))     &kp UP_ARROW    &kp LG(TAB)          &trans
+&kp LG(A)       &kp LG(S)             &kp LG(D)  &kp LG(F)              &kp LG(G)             &trans                                 &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT            &trans
+&kp LG(Z)       &kp LG(X)             &kp LG(C)  &kp LG(V)              &kp LG(B)             &trans                                 &kp LG(LEFT_ARROW)  &trans          &kp LG(RIGHT_ARROW)  &kp LG(W)
+&kp LS(DELETE)  &kp LS(LG(NUMBER_4))  &trans     &kp LS(LC(LESS_THAN))  &kp LS(LC(KP_SLASH))  &mt (LEFT_SHIFT) LS(LC(GREATER_THAN))  &trans              &trans          &trans               &kp LG(LS(T))
             >;
         };
 
@@ -240,9 +240,9 @@
         auto_mouse_ipad {
             label = "IPAD_AUTO_MOUSE";
             bindings = <
-&trans     &trans  &trans    &trans    &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
-&trans     &trans  &trans    &trans    &trans  &trans  &trans    &trans    &trans    &trans
-&trans     &trans  &trans    &trans    &trans  &trans  &trans    &trans    &trans    &trans
+&trans     &trans  &trans    &trans    &trans        &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans     &trans  &trans    &trans    &trans        &trans  &trans    &trans    &trans    &trans
+&trans     &trans  &trans    &trans    &trans        &trans  &trans    &trans    &trans    &trans
 &kp LSHFT  &trans  &kp LGUI  &kp LALT  &lt 10 SPACE  &trans  &trans    &trans    &to 8     &mt RIGHT_ALT 0
             >;
         };
