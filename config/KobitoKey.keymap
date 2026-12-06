@@ -240,8 +240,8 @@
         auto_mouse_ipauto_mouse_ipad {
             label = "IPAD_AUTO_MOUSE";
             bindings = <
-&trans     &mt LEFT_CONTROL S  &trans    &trans    &trans        &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
-&trans     &trans  &trans    &trans    &trans        &trans  &trans    &trans    &trans    &trans
+&trans     &trans  &trans    &trans    &trans        &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans     &mt LEFT_CONTROL S  &trans    &trans    &trans        &trans  &trans    &trans    &trans    &trans
 &trans     &trans  &trans    &trans    &trans        &trans  &trans    &trans    &trans    &trans
 &kp LSHFT  &trans  &kp LGUI  &kp LALT  &lt 10 SPACE  &trans  &trans    &trans    &to 8     &mt RIGHT_ALT 0
             >;   };
